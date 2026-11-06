@@ -1,0 +1,50 @@
+RADAR DE OFERTAS — VERSÃO 2.0
+Identidade visual da V1 + catálogo JSON + página individual.
+
+COMO ABRIR
+1. Extraia o ZIP.
+2. Abra a pasta radar_ofertas_2_0 no VS Code.
+3. Abra index.html com Live Server. Como o catálogo é carregado por fetch(), não abra o HTML por duplo clique.
+
+COMO CADASTRAR UM PRODUTO
+Edite data/produtos.json e acrescente um objeto seguindo o exemplo:
+{
+  "id": "smart-tv-modelo-x",
+  "nome": "Smart TV 4K 55 polegadas",
+  "categoria": "tecnologia",
+  "descricao": "Descrição do produto",
+  "emoji": "📺",
+  "imagem": "imagens/smart-tv.jpg",
+  "preco": 2199.90,
+  "precoAnterior": 2599.90,
+  "link": "https://seu-link-de-afiliado",
+  "loja": "Nome da loja",
+  "destaque": true,
+  "demonstracao": false
+}
+
+IMAGENS
+- Imagem local: coloque o arquivo na pasta imagens e informe, por exemplo, "imagens/smart-tv.jpg".
+- Imagem externa: informe uma URL HTTPS pública no campo "imagem".
+- Se "imagem" ficar vazio ou falhar, o cartão mostra o emoji de reserva.
+
+CATEGORIAS ACEITAS
+tecnologia, beleza, moda, casa, outros.
+
+CUIDADOS
+- Cada produto precisa de um id único.
+- Use URLs completas nos links de afiliados.
+- Só publique preços, preços anteriores e descontos verificados.
+- Respeite as regras do programa de afiliados sobre uso de imagens e links.
+- Os produtos atuais são demonstrativos, sem preços reais e sem links de compra.
+- Não há painel administrativo, banco de dados, pixel ou API nesta versão.
+
+ESTRUTURA
+index.html
+produto.html
+css/style.css
+js/app.js
+js/produto.js
+data/produtos.json
+imagens/
+LEIA-ME.txt

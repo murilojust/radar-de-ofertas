@@ -1,0 +1,59 @@
+
+[
+  {
+    "id": "glosslicious-fran",
+    "nome": "Glosslicious Kit Fran - By Franciny Ehlke",
+    "categoria": "beleza",
+    "descricao": "Kit Fran com três unidades de gloss, brilho intenso, cor vibrante e textura leve.",
+    "emoji": "💄",
+    "imagem": "imagens/glosslicious.png",
+    "preco": 37.70,
+    "precoAnterior": 109.90,
+    "link": "https://meli.la/2WgtSEB",
+    "loja": "Mercado Livre",
+    "destaque": true,
+    "demonstracao": false
+  },
+  {
+    "id": "kiko-hydra-gloss",
+    "nome": "Lip Gloss Hydra 3D Kiko Milano Cor 45",
+    "categoria": "beleza",
+    "descricao": "Gloss labial Hydra 3D, cor 45 Enchanting Rosewood, acabamento brilhante.",
+    "emoji": "💋",
+    "imagem": "imagens/kiko-gloss.png",
+    "preco": 41.67,
+    "precoAnterior": null,
+    "link": "https://meli.la/21qcBah",
+    "loja": "Mercado Livre",
+    "destaque": true,
+    "demonstracao": false
+  },
+  {
+    "id": "maleta-maquiagem",
+    "nome": "Maleta de Maquiagem Completa Profissional Luxo",
+    "categoria": "beleza",
+    "descricao": "Maleta profissional completa com produtos de maquiagem e acessórios.",
+    "emoji": "💄",
+    "imagem": "imagens/maleta-maquiagem.png",
+    "preco": 184.00,
+    "precoAnterior": 210.59,
+    "link": "https://meli.la/1Ukd1VM",
+    "loja": "Mercado Livre",
+    "destaque": true,
+    "demonstracao": false
+  },
+  {
+    "id": "kit-lash-lifting",
+    "nome": "Kit Master Lash Lifting e Brow Lamination",
+    "categoria": "beleza",
+    "descricao": "Kit profissional para curvatura dos cílios e alinhamento das sobrancelhas.",
+    "emoji": "👁️",
+    "imagem": "imagens/lash-lifting.png",
+    "preco": 194.26,
+    "precoAnterior": 399.82,
+    "link": "https://meli.la/26cwUwD",
+    "loja": "Mercado Livre",
+    "destaque": true,
+    "demonstracao": false
+  }
+]
