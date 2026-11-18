@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffd400">
+  <meta name="description" content="Encontre oportunidades de compra em tecnologia, beleza, moda e casa no Radar de Ofertas.">
+  <title>Radar de Ofertas | Encontramos, você economiza!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-strip">OFERTAS E OPORTUNIDADES PARA COMPRAR MELHOR</div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="Radar de Ofertas - página inicial">
+        <span class="brand-mark" aria-hidden="true"><span>R</span><i></i></span>
+        <span class="brand-name">RADAR <b>DE OFERTAS</b><small>ENCONTRAMOS, VOCÊ ECONOMIZA!</small></span>
+      </a>
+
+      <form class="search" id="searchForm" role="search">
+        <input id="searchInput" type="search" placeholder="O que você está procurando?" aria-label="Buscar produtos">
+        <button type="submit" aria-label="Buscar">⌕</button>
+      </form>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </div>
+    <nav class="category-nav" id="categoryNav" aria-label="Categorias">
+      <a href="#ofertas" data-category="todos" class="active">Todas as ofertas</a>
+      <a href="#ofertas" data-category="tecnologia">Tecnologia</a>
+      <a href="#ofertas" data-category="beleza">Beleza</a>
+      <a href="#ofertas" data-category="moda">Moda</a>
+      <a href="#ofertas" data-category="casa">Casa</a>
+      <a href="#ofertas" data-category="outros">Outros</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse"></span> OPORTUNIDADES EM DESTAQUE</span>
+        <h1>Boas escolhas.<br><em>Melhores ofertas.</em></h1>
+        <p>Produtos de várias categorias, oportunidades selecionadas e praticidade para encontrar o que você procura.</p>
+        <a class="button button-dark" href="#ofertas">EXPLORAR OFERTAS <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de sacola de compras">
+        <div class="burst burst-one">OFERTA</div>
+        <div class="burst burst-two">+</div>
+        <div class="shopping-bag"><div class="bag-handle"></div><span>R$</span></div>
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="hero-caption">SEU RADAR DE<br><b>BOAS COMPRAS</b></div>
+      </div>
+    </section>
+
+    <section class="trust-row" aria-label="Vantagens">
+      <div><span class="trust-icon">⌕</span><span><b>Ofertas selecionadas</b><small>Oportunidades em diferentes categorias</small></span></div>
+      <div><span class="trust-icon">✓</span><span><b>Compra na loja parceira</b><small>Você finaliza no site do vendedor</small></span></div>
+      <div><span class="trust-icon">↗</span><span><b>Mais praticidade</b><small>Encontre tudo em um só lugar</small></span></div>
+    </section>
+
+    <section class="offers-section" id="ofertas">
+      <div class="section-heading">
+        <div><span class="section-kicker">NOSSO RADAR ESTÁ LIGADO</span><h2>Ofertas em destaque <span>✦</span></h2></div>
+        <label class="sort-control">Ordenar:
+          <select id="sortSelect" aria-label="Ordenar produtos">
+            <option value="featured">Destaques</option>
+            <option value="price-asc">Menor preço</option>
+            <option value="price-desc">Maior preço</option>
+            <option value="discount">Maior desconto</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="filter-chips" id="filterChips" aria-label="Filtrar por categoria">
+        <button class="chip selected" data-category="todos">Todos</button>
+        <button class="chip" data-category="tecnologia">Tecnologia</button>
+        <button class="chip" data-category="beleza">Beleza</button>
+        <button class="chip" data-category="moda">Moda</button>
+        <button class="chip" data-category="casa">Casa</button>
+        <button class="chip" data-category="outros">Outros</button>
+      </div>
+
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>Nenhum produto encontrado. Tente outra busca ou categoria.</p>
+      <p class="catalog-note">Consulte preço, frete, disponibilidade e condições diretamente na loja parceira. Alguns links podem gerar comissão para o Radar de Ofertas.</p>
+    </section>
+
+    <section class="wide-banner">
+      <div><span>COMPRE COM MAIS INFORMAÇÃO</span><h2>Uma boa oferta começa<br>com uma boa escolha.</h2></div>
+      <a href="#ofertas" class="button button-light">VER PRODUTOS <span>→</span></a>
+      <div class="banner-decoration">%</div>
+    </section>
+
+    <section class="about">
+      <div class="about-symbol">R</div>
+      <div><span class="section-kicker">SOBRE O RADAR</span><h2>Encontramos, você economiza!</h2>
+      <p>O Radar de Ofertas reúne oportunidades de diferentes categorias para facilitar sua pesquisa. Você consulta as informações aqui e, ao escolher um produto, segue para a loja parceira para concluir a compra.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="brand brand-footer" href="#"><span class="brand-mark"><span>R</span><i></i></span><span class="brand-name">RADAR <b>DE OFERTAS</b><small>ENCONTRAMOS, VOCÊ ECONOMIZA!</small></span></a>
+      <p>Oportunidades para comprar melhor.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Radar de Ofertas. Todos os direitos reservados.</span>
+      <span>Alguns links podem ser de afiliados. Podemos receber comissão por compras realizadas, sem custo adicional para você.</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
